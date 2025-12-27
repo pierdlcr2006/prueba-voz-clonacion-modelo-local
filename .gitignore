@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+*.egg-info/
+
+# Audio generado
+audio/*.wav
+output/*.wav
+!audio/.gitkeep
+!output/.gitkeep
+
+# Modelos TTS (muy pesados ~2GB)
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Logs
+*.log
+
+# Variables de entorno
+.env
+.env.local
+
+# Temporales
+tmp/
+*.tmp
+*.bak
+
+.DS_Store
+.vscode/

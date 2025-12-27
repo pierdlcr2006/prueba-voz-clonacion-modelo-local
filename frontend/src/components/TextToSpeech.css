@@ -1,0 +1,266 @@
+.text-to-speech {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+.text-to-speech.disabled {
+  opacity: 0.7;
+}
+
+.text-to-speech h2 {
+  margin: 0 0 16px 0;
+  color: #fff;
+  font-size: 1.5rem;
+}
+
+.warning-message {
+  background: #78350f;
+  color: #fcd34d;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.tts-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  color: #94a3b8;
+  font-weight: 500;
+}
+
+.form-group textarea {
+  background: #0f172a;
+  border: 2px solid #334155;
+  border-radius: 8px;
+  padding: 12px;
+  color: #fff;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 100px;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.form-group textarea:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.form-group textarea:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-group textarea::placeholder {
+  color: #64748b;
+}
+
+.char-count {
+  text-align: right;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.form-group select {
+  background: #0f172a;
+  border: 2px solid #334155;
+  border-radius: 8px;
+  padding: 12px;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.form-group select:focus {
+  outline: none;
+  border-color: #3b82f6;
+}
+
+.form-group select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.sample-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sample-label {
+  color: #94a3b8;
+  font-size: 0.9rem;
+}
+
+.sample-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.btn-sample {
+  background: #1e3a5f;
+  border: 1px solid #3b82f6;
+  border-radius: 6px;
+  padding: 8px 12px;
+  color: #93c5fd;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-sample:hover:not(:disabled) {
+  background: #2563eb;
+  color: #fff;
+}
+
+.btn-sample:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.btn-generate {
+  background: linear-gradient(135deg, #10b981, #059669);
+  color: white;
+  font-size: 1.1rem;
+  padding: 14px 28px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-generate:hover:not(:disabled) {
+  transform: scale(1.02);
+  box-shadow: 0 4px 20px rgba(16, 185, 129, 0.4);
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.audio-result {
+  margin-top: 24px;
+  padding: 20px;
+  background: #0f172a;
+  border-radius: 12px;
+  border: 2px solid #10b981;
+}
+
+.audio-result h3 {
+  margin: 0 0 16px 0;
+  color: #10b981;
+  font-size: 1.1rem;
+}
+
+.audio-player {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+.btn-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #374151;
+  color: #e5e7eb;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: background 0.2s;
+}
+
+.btn-download:hover {
+  background: #4b5563;
+}
+
+.generating-info {
+  margin-top: 24px;
+  text-align: center;
+  padding: 24px;
+  background: #0f172a;
+  border-radius: 12px;
+}
+
+.generating-info p {
+  color: #e2e8f0;
+  margin: 16px 0 8px 0;
+}
+
+.generating-info small {
+  color: #64748b;
+}
+
+.loading-animation {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.loading-animation span {
+  width: 12px;
+  height: 12px;
+  background: #3b82f6;
+  border-radius: 50%;
+  animation: bounce 1.4s ease-in-out infinite;
+}
+
+.loading-animation span:nth-child(1) {
+  animation-delay: 0s;
+}
+
+.loading-animation span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.loading-animation span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+.error-message {
+  background: #7f1d1d;
+  color: #fca5a5;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-top: 16px;
+  text-align: center;
+}
